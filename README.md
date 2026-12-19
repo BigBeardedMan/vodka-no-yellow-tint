@@ -28,6 +28,14 @@ A standalone native `.dll` mod **intended for [VODKA](https://github.com/skuza-o
 
 To uninstall or temporarily disable it, toggle it off in VODKA Launcher's **Mods** tab (or remove `NoYellowTint.dll`).
 
+## Verification & VirusTotal (`v1.0.0`)
+
+- **VirusTotal (`NoYellowTint-v1.0.0-win64.zip`):** [0 / 67 detections — Clean](https://www.virustotal.com/gui/file/e99073c367288452033450d5c3b93ea34191d6e0cb71f82c31b277d4438adb80)
+- **SHA-256 (`NoYellowTint-v1.0.0-win64.zip`):** `e99073c367288452033450d5c3b93ea34191d6e0cb71f82c31b277d4438adb80`
+- **SHA-256 (`NoYellowTint.dll`):** `e12537eb43286981827d7f7f80d1bec69d6e4773b7a91ea8c1ef3921eac5295d`
+
+[![VirusTotal scan: 0/67 detections](assets/virustotal-v1.0.0.png)](https://www.virustotal.com/gui/file/e99073c367288452033450d5c3b93ea34191d6e0cb71f82c31b277d4438adb80)
+
 ## Configuration (`NoYellowTint.ini`)
 
 `NoYellowTint.ini` is auto-created beside `NoYellowTint.dll` if missing and hot-reloads automatically every second when saved:
